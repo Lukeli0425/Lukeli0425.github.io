@@ -230,6 +230,53 @@
           <table
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
             <tbody>
+              <tr>
+                <td style="padding:15px;width:30%;max-width:30%;vertical-align:middle" align="center">
+                  <div class="one">
+                    <img id="d4-teaser" width="100%" alt="D4 depth map of a ZEDD scene">
+                    <script type="text/javascript">
+                      // The auditorium on a normal visit; a random ZEDD scene when the page is refreshed.
+                      (function () {
+                        var gifs = ['zedd_2_stairs.gif', 'zedd_4_lounge.gif', 'zedd_9_auditorium.gif', 'zedd_16_doorway.gif', 'zedd_18_printer.gif', 'zedd_19_fig_tree.gif', 'zedd_20_plant.gif', 'zedd_24_armchair.gif', 'zedd_38_desk.gif', 'zedd_43_lecture_hall.gif', 'zedd_44_lamps.gif'];
+                        var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+                        var reloaded = nav ? nav.type === 'reload' : (window.performance && performance.navigation && performance.navigation.type === 1);
+                        var gif = reloaded ? gifs[Math.floor(Math.random() * gifs.length)] : 'zedd_9_auditorium.gif';
+                        document.getElementById('d4-teaser').src = 'images/' + gif;
+                      })();
+                    </script>
+                    <noscript><img width="100%" src="images/zedd_9_auditorium.gif" alt="D4 depth map of a ZEDD scene"></noscript>
+                  </div>
+                </td>
+
+                <td width="75%" valign="center">
+                  <papertitle>
+                    <a href="https://nubivlab.github.io/D4/"><b><span style="font-family: 'Times New Roman', Times, serif; font-size: 1.1em;">D<sup>4</sup></span>: Dense Depth from Differential Defocus</b></a>
+                  </papertitle>
+                  <br>
+                  <strong>Tianao Li</strong>,
+                  Mairui Li,
+                  <a href="https://hermera.github.io/">Hongyu Wen</a>,
+                  <a href="https://www.cs.unc.edu/~cpk/">Praneeth Chakravarthula</a>,
+                  <a href="https://www.qiguo.org">Qi Guo</a>,
+                  <a href="https://www.alexander.vision/">Emma Alexander</a>
+                  <br>
+                  <em>arXiv preprint, 2026</em>
+                  <br>
+                  <a href="https://nubivlab.github.io/D4/"><b>[Project Page]</b></a>
+                  <!-- <a href=""><b>[Paper]</b></a> -->
+                  <!-- <a href="https://arxiv.org/abs/ARXIV_ID"><b>[arXiv]</b></a> -->
+                  <!-- <a href=""><b>[Code]</b></a> -->
+                  <br>
+                  <p>We introduce <span style="font-family: 'Times New Roman', Times, serif; font-size: 1.1em;"><b>D<sup>4</sup></b></span>, a lightweight framework that produces dense metric depth
+                    from differential defocus by combining a physics-based initialization with a data-driven depth prior.</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table
+            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
               <tr onmouseout="strong_lensing_stop()" onmouseover="strong_lensing_start()">
                 <td style="padding:15px;width:30%;max-width:30%;vertical-align:middle" align="center">
                   <div class="one">
@@ -326,7 +373,7 @@
               <tr>
                 <td style="padding:15px;width:30%;max-width:30%;vertical-align:middle" align="center">
                   <div class="one">
-                    <img width="85%" src="images/ShuffleFlow.png">
+                    <img width="95%" src="images/ShuffleFlow.png">
                   </div>
                 </td>
 
@@ -365,7 +412,7 @@
               <tr>
                 <td style="padding:15px;width:30%;max-width:30%;vertical-align:middle" align="center">
                   <div class="one">
-                    <img width="85%" src="images/SpiderCam.png">
+                    <img width="95%" src="images/SpiderCam.png">
                   </div>
                 </td>
 
