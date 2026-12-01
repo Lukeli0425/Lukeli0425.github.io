@@ -235,16 +235,16 @@
                   <div class="one">
                     <img id="d4-teaser" width="100%" alt="D4 depth map of a ZEDD scene">
                     <script type="text/javascript">
-                      // The auditorium on a normal visit; a random ZEDD scene when the page is refreshed.
+                      // The lecture hall on a normal visit; a random ZEDD scene when the page is refreshed.
                       (function () {
                         var gifs = ['zedd_2_stairs.gif', 'zedd_4_lounge.gif', 'zedd_9_auditorium.gif', 'zedd_16_doorway.gif', 'zedd_18_printer.gif', 'zedd_19_fig_tree.gif', 'zedd_20_plant.gif', 'zedd_24_armchair.gif', 'zedd_43_lecture_hall.gif', 'zedd_44_lamps.gif'];
                         var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
                         var reloaded = nav ? nav.type === 'reload' : (window.performance && performance.navigation && performance.navigation.type === 1);
-                        var gif = reloaded ? gifs[Math.floor(Math.random() * gifs.length)] : 'zedd_9_auditorium.gif';
+                        var gif = reloaded ? gifs[Math.floor(Math.random() * gifs.length)] : 'zedd_43_lecture_hall.gif';
                         document.getElementById('d4-teaser').src = 'images/' + gif;
                       })();
                     </script>
-                    <noscript><img width="100%" src="images/zedd_9_auditorium.gif" alt="D4 depth map of a ZEDD scene"></noscript>
+                    <noscript><img width="100%" src="images/zedd_43_lecture_hall.gif" alt="D4 depth map of a ZEDD scene"></noscript>
                   </div>
                 </td>
 
