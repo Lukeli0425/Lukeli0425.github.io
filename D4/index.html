@@ -100,7 +100,9 @@
     .compare-handle { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45); z-index: 3; outline: none; }
     .compare-knob { position: absolute; top: 50%; left: 50%; width: 2.4rem; height: 2.4rem; margin: -1.2rem 0 0 -1.2rem; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; color: #363636; font-size: 0.95rem; }
     .compare-handle:focus-visible .compare-knob { box-shadow: 0 0 0 3px #3273dc; }
-    .demo-colorbar { position: absolute; top: 0; left: 100%; width: 20%; height: auto; } /* hangs right of the centered image; 130/650 of its width */
+    /* Hangs right of the centered image. In the 130x482 colorbar PNGs the bar's frame spans rows 14-468 (455 px),
+       so scale by 482/455 and shift up by 14/455 of the image height to make the frame match the image's top and bottom. */
+    .demo-colorbar { position: absolute; left: 100%; top: -3.0769%; height: 105.934%; width: auto; max-width: none; }
     #demo .caption { max-width: 920px; margin: 1rem auto 0; text-align: justify; text-align-last: left; hyphens: auto; }
     @media screen and (max-width: 768px) {
       .demo-view { width: 78%; }
@@ -224,6 +226,9 @@
         </div>
         <img class="demo-colorbar" id="demo-colorbar" alt="Depth color scale in meters">
       </div>
+      <p class="caption">
+        <b>Drag the line to compare any two depth maps</b> on real-world scenes from the ZEDD validation split.
+      </p>
       <div class="demo-controls">
         <div class="demo-row">
           <span class="demo-label">Scene</span>
@@ -236,7 +241,6 @@
             <button type="button" class="demo-pill" data-scene="19">Fig tree</button>
             <button type="button" class="demo-pill" data-scene="20">Plant</button>
             <button type="button" class="demo-pill" data-scene="24">Armchair</button>
-            <button type="button" class="demo-pill" data-scene="38">Desk</button>
             <button type="button" class="demo-pill" data-scene="43">Lecture hall</button>
             <button type="button" class="demo-pill" data-scene="44">Lamps</button>
           </div>
@@ -361,9 +365,6 @@
           preload(state.scene);
         })();
       </script>
-      <p class="caption">
-        <b>Drag the line to compare any two depth maps</b> on real-world scenes from the ZEDD validation split.
-      </p>
     </div>
   </section>
 
